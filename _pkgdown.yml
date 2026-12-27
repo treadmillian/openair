@@ -87,6 +87,7 @@ reference:
     Time series, temporal variation by hour, weekday and month, calendar plots
     and heat maps.
   contents:
+  - summaryPlot
   - timePlot
   - timeProp
   - timeVariation

@@ -17,6 +17,12 @@
 
 ## New Features
 
+- `summaryPlot()` returns, rewritten in `ggplot2`, to check the availability and distribution of data:
+  - `method` chooses between `"histogram"` and `"density"`, and `bins` sets the number of histogram bins. The old names, `type` and `breaks`, are deprecated, as is `cols = "greyscale"` in favour of `theme = "print"`.
+  - `pollutant` can be used to choose which variables to show, and `theme` and `date.format` are new.
+  - The returned `data` include the statistics, data capture and blocks of missing data.
+  - Wind direction is vector-averaged, and bins suit the resolution of rounded data.
+
 - Polar plots (`windRose()`, `pollutionRose()`, `polarPlot()`, `polarFreq()`, `percentileRose()`, `polarAnnulus()`, `polarCluster()`, `polarDiff()`) gain `compass.points`: `8` or `16` for intercardinal labels, `0` for none (#398).
 
 - The built-in `theme`s now set diverging colour scales, used by `polarDiff()`, `windRose()` with `ws2`/`wd2`, `corPlot()` and `trajLevel(statistic = "difference")`: `"modern"` red-blue, `"dark"` berlin, `"soft"` purple-orange and `"print"` grey-red.
