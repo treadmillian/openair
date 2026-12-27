@@ -107,6 +107,7 @@ reference:
   - scatterPlot
   - corPlot
   - runRegression
+  - linearRelation
   - distPlot
   - variationPlot
 

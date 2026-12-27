@@ -23,6 +23,12 @@
   - The returned `data` include the statistics, data capture and blocks of missing data.
   - Wind direction is vector-averaged, and bins suit the resolution of rounded data.
 
+- `linearRelation()` returns, rewritten in `ggplot2`, to show how the slope between two pollutants varies over time, by hour or by weekday:
+  - `type` splits the data by any `cutData()` type. `condition = TRUE` is deprecated in favour of `type = "year"`.
+  - `theme`, `ref.y` and `date.format` are new.
+  - Calendar `period`s are now true calendar periods; previously `period = "month"` ran from the middle of one month to the middle of the next.
+  - The returned `data` include the 95% confidence interval as `lower` and `upper` (replacing `seslope`), and `r_squared` and `n` replace `rsquare` and `N`.
+
 - Polar plots (`windRose()`, `pollutionRose()`, `polarPlot()`, `polarFreq()`, `percentileRose()`, `polarAnnulus()`, `polarCluster()`, `polarDiff()`) gain `compass.points`: `8` or `16` for intercardinal labels, `0` for none (#398).
 
 - The built-in `theme`s now set diverging colour scales, used by `polarDiff()`, `windRose()` with `ws2`/`wd2`, `corPlot()` and `trajLevel(statistic = "difference")`: `"modern"` red-blue, `"dark"` berlin, `"soft"` purple-orange and `"print"` grey-red.
